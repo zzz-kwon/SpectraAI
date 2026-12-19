@@ -24,3 +24,4 @@ shutil.copyfile(root/'benchmark/cases.json',dest/'cases.json')
 index = dest/'index.html'
 index.write_text(index.read_text().replace('<script defer src="app.js">','<script defer src="browser.js"></script>\n    <script defer src="app.js">'))
 (dest/'.nojekyll').touch()
+shutil.copyfile(root/'LICENSE',dest/'LICENSE')
