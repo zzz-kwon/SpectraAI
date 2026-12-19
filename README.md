@@ -2,7 +2,7 @@
 
 面向普通有机小分子的本地教学工具。所有峰表均在本机计算。无需账号、API 密钥或云服务。
 
-[打开在线工作台](https://jikuanzhuang-alt.github.io/SpectraAI/) · [浏览真实谱图测试结果](https://jikuanzhuang-alt.github.io/SpectraAI/#tests)
+[打开在线工作台](https://zzz-kwon.github.io/SpectraAI/) · [浏览真实谱图测试结果](https://zzz-kwon.github.io/SpectraAI/#tests)
 
 ## 浏览器版
 
