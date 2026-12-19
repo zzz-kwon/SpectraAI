@@ -1,0 +1,4210 @@
+[
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "乙酸乙酯",
+  "split": "dev",
+  "cas": "141786",
+  "kind": "IR",
+  "name": "乙酸乙酯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "141786IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C141786&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 7,
+   "found": 7,
+   "ref": 7,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "乙酸乙酯",
+  "split": "dev",
+  "cas": "141786",
+  "kind": "MS",
+  "name": "乙酸乙酯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "141786Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C141786&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙酸乙酯",
+  "split": "dev",
+  "cas": "141786",
+  "kind": "H",
+  "name": "乙酸乙酯",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "141786-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-ethyl-acetate.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 4,
+  "tie": 1,
+  "matched": 6,
+  "found": 8,
+  "ref": 6,
+  "first": "丙酸甲酯",
+  "split": "dev",
+  "cas": "78933",
+  "kind": "IR",
+  "name": "丁酮",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "78933IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78933&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 4,
+   "tie": 1,
+   "matched": 5,
+   "found": 5,
+   "ref": 6,
+   "first": "丙酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 5,
+  "found": 5,
+  "ref": 5,
+  "first": "丁酮",
+  "split": "dev",
+  "cas": "78933",
+  "kind": "MS",
+  "name": "丁酮",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "78933Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78933&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 5,
+   "found": 5,
+   "ref": 5,
+   "first": "丁酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "丁酮",
+  "split": "dev",
+  "cas": "78933",
+  "kind": "H+C",
+  "name": "丁酮",
+  "detected": "H+C",
+  "known": true,
+  "files": [
+   "78933-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-2-butanone.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "丁酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 5,
+  "tie": 1,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "甲酸异丙酯",
+  "split": "dev",
+  "cas": "123728",
+  "kind": "IR",
+  "name": "丁醛",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "123728IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C123728&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 5,
+   "tie": 1,
+   "matched": 7,
+   "found": 7,
+   "ref": 7,
+   "first": "甲酸异丙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "matched": 11,
+  "found": 11,
+  "ref": 12,
+  "first": "丁酮",
+  "split": "dev",
+  "cas": "123728",
+  "kind": "MS",
+  "name": "丁醛",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "123728Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C123728&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "matched": 11,
+   "found": 11,
+   "ref": 12,
+   "first": "丁酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 6,
+  "found": 6,
+  "ref": 8,
+  "first": "甲醇",
+  "split": "dev",
+  "cas": "71363",
+  "kind": "IR",
+  "name": "正丁醇",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "71363IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71363&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 8,
+   "first": "甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 16,
+  "found": 16,
+  "ref": 16,
+  "first": "乙酸",
+  "split": "dev",
+  "cas": "71363",
+  "kind": "MS",
+  "name": "正丁醇",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "71363Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71363&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 15,
+   "found": 15,
+   "ref": 16,
+   "first": "乙酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "正丁醇",
+  "split": "dev",
+  "cas": "71363",
+  "kind": "H",
+  "name": "正丁醇",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "71363-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-butanol-1.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "正丁醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 6,
+  "found": 7,
+  "ref": 7,
+  "first": "溴乙烷",
+  "split": "dev",
+  "cas": "74964",
+  "kind": "IR",
+  "name": "溴乙烷",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "74964IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C74964&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 5,
+   "found": 6,
+   "ref": 7,
+   "first": "溴乙烷"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 9,
+  "found": 9,
+  "ref": 9,
+  "first": "溴乙烷",
+  "split": "dev",
+  "cas": "74964",
+  "kind": "MS",
+  "name": "溴乙烷",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "74964Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C74964&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 9,
+   "found": 9,
+   "ref": 9,
+   "first": "溴乙烷"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "溴乙烷",
+  "split": "dev",
+  "cas": "74964",
+  "kind": "H",
+  "name": "溴乙烷",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "74964-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-bromoethane.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "溴乙烷"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "乙酸乙酯",
+  "split": "dev",
+  "cas": "105373",
+  "kind": "IR",
+  "name": "丙酸乙酯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "105373IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C105373&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 7,
+   "found": 7,
+   "ref": 7,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 8,
+  "found": 8,
+  "ref": 8,
+  "first": "丙酸乙酯",
+  "split": "dev",
+  "cas": "105373",
+  "kind": "MS",
+  "name": "丙酸乙酯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "105373Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C105373&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 8,
+   "found": 8,
+   "ref": 8,
+   "first": "丙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "甲醇",
+  "split": "dev",
+  "cas": "64175",
+  "kind": "IR",
+  "name": "乙醇",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "64175IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C64175&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 0,
+  "matched": 9,
+  "found": 9,
+  "ref": 9,
+  "first": "二甲醚",
+  "split": "dev",
+  "cas": "64175",
+  "kind": "MS",
+  "name": "乙醇",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "64175Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C64175&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 0,
+   "matched": 9,
+   "found": 9,
+   "ref": 9,
+   "first": "二甲醚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 10,
+  "found": 12,
+  "ref": 10,
+  "first": "苯乙酮",
+  "split": "dev",
+  "cas": "98862",
+  "kind": "IR",
+  "name": "苯乙酮",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "98862IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C98862&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 10,
+   "found": 12,
+   "ref": 10,
+   "first": "苯乙酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 9,
+  "found": 9,
+  "ref": 9,
+  "first": "苯乙酮",
+  "split": "dev",
+  "cas": "98862",
+  "kind": "MS",
+  "name": "苯乙酮",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "98862Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C98862&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 9,
+   "found": 9,
+   "ref": 9,
+   "first": "苯乙酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "matched": 6,
+  "found": 7,
+  "ref": 7,
+  "first": "苯",
+  "split": "dev",
+  "cas": "108883",
+  "kind": "IR",
+  "name": "甲苯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "108883IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108883&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 7,
+   "first": "苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "甲苯",
+  "split": "dev",
+  "cas": "108883",
+  "kind": "MS",
+  "name": "甲苯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "108883Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108883&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "甲苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 11,
+  "found": 12,
+  "ref": 16,
+  "first": "乙腈",
+  "split": "dev",
+  "cas": "75058",
+  "kind": "IR",
+  "name": "乙腈",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "75058IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75058&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 8,
+   "found": 9,
+   "ref": 16,
+   "first": "乙腈"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 4,
+  "found": 4,
+  "ref": 4,
+  "first": "乙腈",
+  "split": "dev",
+  "cas": "75058",
+  "kind": "MS",
+  "name": "乙腈",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "75058Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75058&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 4,
+   "found": 4,
+   "ref": 4,
+   "first": "乙腈"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "乙酸乙酯",
+  "split": "holdout",
+  "cas": "554121",
+  "kind": "IR",
+  "name": "丙酸甲酯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "554121IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C554121&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "matched": 7,
+   "found": 7,
+   "ref": 7,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 9,
+  "found": 9,
+  "ref": 9,
+  "first": "丙酸甲酯",
+  "split": "holdout",
+  "cas": "554121",
+  "kind": "MS",
+  "name": "丙酸甲酯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "554121Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C554121&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 9,
+   "found": 9,
+   "ref": 9,
+   "first": "丙酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "丙酸甲酯",
+  "split": "holdout",
+  "cas": "554121",
+  "kind": "H",
+  "name": "丙酸甲酯",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "554121-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-methyl-propionate.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "丙酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 3,
+  "tie": 0,
+  "matched": 8,
+  "found": 8,
+  "ref": 8,
+  "first": "丁酮",
+  "split": "holdout",
+  "cas": "78842",
+  "kind": "MS",
+  "name": "异丁醛",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "78842Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78842&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 3,
+   "tie": 0,
+   "matched": 8,
+   "found": 8,
+   "ref": 8,
+   "first": "丁酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "异丁醛",
+  "split": "holdout",
+  "cas": "78842",
+  "kind": "H",
+  "name": "异丁醛",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "78842-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-Isobutyraldehyde.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "异丁醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 5,
+  "found": 5,
+  "ref": 5,
+  "first": "丙酸甲酯",
+  "split": "holdout",
+  "cas": "107879",
+  "kind": "IR",
+  "name": "2-戊酮",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "107879IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107879&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 5,
+   "found": 5,
+   "ref": 5,
+   "first": "丙酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 7,
+  "found": 7,
+  "ref": 8,
+  "first": "2-戊酮",
+  "split": "holdout",
+  "cas": "107879",
+  "kind": "MS",
+  "name": "2-戊酮",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "107879Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107879&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 7,
+   "found": 7,
+   "ref": 8,
+   "first": "2-戊酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "2-戊酮",
+  "split": "holdout",
+  "cas": "107879",
+  "kind": "H",
+  "name": "2-戊酮",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "107879-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-2-pentanone.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "2-戊酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 3,
+  "tie": 1,
+  "matched": 0,
+  "found": 5,
+  "ref": 0,
+  "first": "丙酮",
+  "split": "holdout",
+  "cas": "96220",
+  "kind": "IR",
+  "name": "3-戊酮",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "96220IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C96220&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 3,
+   "tie": 1,
+   "matched": 0,
+   "found": 5,
+   "ref": 0,
+   "first": "丙酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 4,
+  "found": 4,
+  "ref": 4,
+  "first": "3-戊酮",
+  "split": "holdout",
+  "cas": "96220",
+  "kind": "MS",
+  "name": "3-戊酮",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "96220Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C96220&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 4,
+   "found": 4,
+   "ref": 4,
+   "first": "3-戊酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "3-戊酮",
+  "split": "holdout",
+  "cas": "96220",
+  "kind": "H",
+  "name": "3-戊酮",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "96220-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-pentanone-3.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "3-戊酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "matched": 6,
+  "found": 9,
+  "ref": 6,
+  "first": "丁酸",
+  "split": "holdout",
+  "cas": "79312",
+  "kind": "IR",
+  "name": "异丁酸",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "79312IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79312&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "matched": 6,
+   "found": 8,
+   "ref": 6,
+   "first": "丁酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 0,
+  "matched": 8,
+  "found": 8,
+  "ref": 8,
+  "first": "乙酸乙酯",
+  "split": "holdout",
+  "cas": "79312",
+  "kind": "MS",
+  "name": "异丁酸",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "79312Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79312&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 0,
+   "matched": 8,
+   "found": 8,
+   "ref": 8,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 0,
+  "first": "3-戊酮",
+  "split": "holdout",
+  "cas": "79312",
+  "kind": "H",
+  "name": "异丁酸",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "79312-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-isobutyric-acid.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 0,
+   "first": "3-戊酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 5,
+  "tie": 1,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "乙酸乙酯",
+  "split": "holdout",
+  "cas": "109604",
+  "kind": "IR",
+  "name": "乙酸正丙酯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "109604IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C109604&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 5,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 7,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "乙酸乙酯",
+  "split": "holdout",
+  "cas": "109604",
+  "kind": "MS",
+  "name": "乙酸正丙酯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "109604Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C109604&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 5,
+   "found": 5,
+   "ref": 6,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙酸正丙酯",
+  "split": "holdout",
+  "cas": "109604",
+  "kind": "H+C",
+  "name": "乙酸正丙酯",
+  "detected": "H+C",
+  "known": true,
+  "files": [
+   "109604-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-acetate-propyl-r-18r1.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙酸正丙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 3,
+  "tie": 1,
+  "matched": 8,
+  "found": 8,
+  "ref": 8,
+  "first": "乙酸乙酯",
+  "split": "holdout",
+  "cas": "108214",
+  "kind": "IR",
+  "name": "乙酸异丙酯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "108214IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108214&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 3,
+   "tie": 1,
+   "matched": 8,
+   "found": 8,
+   "ref": 8,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "乙酸异丙酯",
+  "split": "holdout",
+  "cas": "108214",
+  "kind": "MS",
+  "name": "乙酸异丙酯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "108214Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108214&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 7,
+   "found": 7,
+   "ref": 7,
+   "first": "乙酸异丙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙酸异丙酯",
+  "split": "holdout",
+  "cas": "108214",
+  "kind": "H",
+  "name": "乙酸异丙酯",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "108214-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-acetate-isopropyl-r-18r3.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙酸异丙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 5,
+  "found": 5,
+  "ref": 5,
+  "first": "乙酸乙酯",
+  "split": "holdout",
+  "cas": "67641",
+  "kind": "IR",
+  "name": "丙酮",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "67641IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67641&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 5,
+   "found": 5,
+   "ref": 5,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 5,
+  "found": 5,
+  "ref": 5,
+  "first": "丙酮",
+  "split": "holdout",
+  "cas": "67641",
+  "kind": "MS",
+  "name": "丙酮",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "67641Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67641&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 5,
+   "found": 5,
+   "ref": 5,
+   "first": "丙酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 8,
+  "found": 9,
+  "ref": 8,
+  "first": "甲酸异丙酯",
+  "split": "holdout",
+  "cas": "100527",
+  "kind": "IR",
+  "name": "苯甲醛",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "100527IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100527&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 8,
+   "found": 9,
+   "ref": 8,
+   "first": "甲酸异丙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 10,
+  "found": 10,
+  "ref": 11,
+  "first": "苯甲醛",
+  "split": "holdout",
+  "cas": "100527",
+  "kind": "MS",
+  "name": "苯甲醛",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "100527Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100527&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 10,
+   "found": 10,
+   "ref": 11,
+   "first": "苯甲醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 12,
+  "found": 12,
+  "ref": 12,
+  "first": "苯酚",
+  "split": "holdout",
+  "cas": "108952",
+  "kind": "IR",
+  "name": "苯酚",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "108952IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108952&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 12,
+   "found": 12,
+   "ref": 12,
+   "first": "苯酚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 10,
+  "found": 10,
+  "ref": 10,
+  "first": "苯酚",
+  "split": "holdout",
+  "cas": "108952",
+  "kind": "MS",
+  "name": "苯酚",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "108952Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108952&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 10,
+   "found": 10,
+   "ref": 10,
+   "first": "苯酚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 10,
+  "found": 10,
+  "ref": 11,
+  "first": "乙醚",
+  "split": "holdout",
+  "cas": "60297",
+  "kind": "IR",
+  "name": "乙醚",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "60297IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C60297&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 9,
+   "found": 9,
+   "ref": 11,
+   "first": "乙醚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "matched": 7,
+  "found": 7,
+  "ref": 8,
+  "first": "乙酸甲酯",
+  "split": "holdout",
+  "cas": "60297",
+  "kind": "MS",
+  "name": "乙醚",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "60297Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C60297&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "matched": 7,
+   "found": 7,
+   "ref": 8,
+   "first": "乙酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 3,
+  "tie": 1,
+  "matched": 11,
+  "found": 11,
+  "ref": 12,
+  "first": "苯酚",
+  "split": "holdout",
+  "cas": "62533",
+  "kind": "IR",
+  "name": "苯胺",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "62533IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C62533&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 3,
+   "tie": 1,
+   "matched": 11,
+   "found": 12,
+   "ref": 12,
+   "first": "苯酚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 3,
+  "tie": 1,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "甲苯",
+  "split": "holdout",
+  "cas": "62533",
+  "kind": "MS",
+  "name": "苯胺",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "62533Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C62533&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 3,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "甲苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "正丁酰苯",
+  "split": "external",
+  "cas": "495409",
+  "kind": "H+C",
+  "name": "正丁酰苯",
+  "detected": "H+C",
+  "known": true,
+  "files": [
+   "495409-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-butyrophenone.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "正丁酰苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "正丁苯",
+  "split": "external",
+  "cas": "104518",
+  "kind": "H+C",
+  "name": "正丁苯",
+  "detected": "H+C",
+  "known": true,
+  "files": [
+   "104518-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-butyl-benzene-CGF.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "正丁苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "苯乙醚",
+  "split": "external",
+  "cas": "103731",
+  "kind": "H+C",
+  "name": "苯乙醚",
+  "detected": "H+C",
+  "known": true,
+  "files": [
+   "103731-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-ethoxybenzene.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "苯乙醚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "first": "苯甲酸乙酯",
+  "split": "external",
+  "cas": "70111",
+  "kind": "H+C",
+  "name": "苯甲酰甲基溴",
+  "detected": "H+C",
+  "known": false,
+  "files": [
+   "70111-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-phenacyl-bromide.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "first": "苯甲酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "first": "乙苯",
+  "split": "external",
+  "cas": "98840",
+  "kind": "H+C",
+  "name": "1-苯乙胺",
+  "detected": "H+C",
+  "known": false,
+  "files": [
+   "98840-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-alpha-methyl-benzyl-amine.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "first": "苯正丁醚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "first": "苯甲醚",
+  "split": "external",
+  "cas": "578574",
+  "kind": "H+C",
+  "name": "邻溴苯甲醚",
+  "detected": "H+C",
+  "known": false,
+  "files": [
+   "578574-0.png"
+  ],
+  "urls": [
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-2-bromo-anisole.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "first": "苯甲醚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 8,
+  "found": 8,
+  "ref": 8,
+  "first": "异丙醇",
+  "split": "blind",
+  "cas": "67630",
+  "kind": "IR",
+  "name": "异丙醇",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "67630IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67630&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 8,
+   "found": 8,
+   "ref": 8,
+   "first": "异丙醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 9,
+  "found": 9,
+  "ref": 9,
+  "first": "丙酮",
+  "split": "blind",
+  "cas": "67630",
+  "kind": "MS",
+  "name": "异丙醇",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "67630Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67630&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 9,
+   "found": 9,
+   "ref": 9,
+   "first": "丙酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 9,
+  "found": 10,
+  "ref": 9,
+  "first": "乙酰胺",
+  "split": "blind",
+  "cas": "64197",
+  "kind": "IR",
+  "name": "乙酸",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "64197IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C64197&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 8,
+   "found": 8,
+   "ref": 9,
+   "first": "乙酰胺"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "乙酸",
+  "split": "blind",
+  "cas": "64197",
+  "kind": "MS",
+  "name": "乙酸",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "64197Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C64197&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "乙酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "matched": 8,
+  "found": 8,
+  "ref": 9,
+  "first": "乙酸乙酯",
+  "split": "blind",
+  "cas": "79209",
+  "kind": "IR",
+  "name": "乙酸甲酯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "79209IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79209&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "matched": 8,
+   "found": 8,
+   "ref": 9,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "乙酸甲酯",
+  "split": "blind",
+  "cas": "79209",
+  "kind": "MS",
+  "name": "乙酸甲酯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "79209Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79209&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "乙酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 6,
+  "found": 6,
+  "ref": 8,
+  "first": "苯乙酮",
+  "split": "blind",
+  "cas": "71432",
+  "kind": "IR",
+  "name": "苯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "71432IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71432&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 8,
+   "first": "苯乙酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 7,
+  "found": 7,
+  "ref": 8,
+  "first": "苯",
+  "split": "blind",
+  "cas": "71432",
+  "kind": "MS",
+  "name": "苯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "71432Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71432&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 7,
+   "found": 7,
+   "ref": 8,
+   "first": "苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 3,
+  "tie": 1,
+  "matched": 0,
+  "found": 5,
+  "ref": 0,
+  "first": "苯",
+  "split": "blind",
+  "cas": "100414",
+  "kind": "IR",
+  "name": "乙苯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "100414IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100414&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 3,
+   "tie": 1,
+   "matched": 0,
+   "found": 5,
+   "ref": 0,
+   "first": "苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 8,
+  "found": 8,
+  "ref": 10,
+  "first": "乙苯",
+  "split": "blind",
+  "cas": "100414",
+  "kind": "MS",
+  "name": "乙苯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "100414Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100414&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 8,
+   "found": 8,
+   "ref": 10,
+   "first": "乙苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 10,
+  "found": 10,
+  "ref": 11,
+  "first": "丁酸",
+  "split": "blind",
+  "cas": "75070",
+  "kind": "IR",
+  "name": "乙醛",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "75070IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75070&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 9,
+   "found": 9,
+   "ref": 11,
+   "first": "丁酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "乙醛",
+  "split": "blind",
+  "cas": "75070",
+  "kind": "MS",
+  "name": "乙醛",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "75070Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75070&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "乙醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "甲醇",
+  "split": "blind",
+  "cas": "78831",
+  "kind": "IR",
+  "name": "异丁醇",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "78831IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78831&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "matched": 12,
+  "found": 12,
+  "ref": 12,
+  "first": "正丁醇",
+  "split": "blind",
+  "cas": "78831",
+  "kind": "MS",
+  "name": "异丁醇",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "78831Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78831&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "matched": 12,
+   "found": 12,
+   "ref": 12,
+   "first": "正丁醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "甲醇",
+  "split": "blind",
+  "cas": "67561",
+  "kind": "IR",
+  "name": "甲醇",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "67561IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67561&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 5,
+   "found": 6,
+   "ref": 6,
+   "first": "甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 5,
+  "found": 5,
+  "ref": 5,
+  "first": "甲醇",
+  "split": "blind",
+  "cas": "67561",
+  "kind": "MS",
+  "name": "甲醇",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "67561Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67561&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 5,
+   "found": 5,
+   "ref": 5,
+   "first": "甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "乙酸乙酯",
+  "split": "outside",
+  "cas": "108941",
+  "kind": "IR",
+  "name": "环己酮",
+  "detected": "IR",
+  "known": false,
+  "files": [
+   "108941IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108941&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 7,
+   "found": 7,
+   "ref": 7,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "matched": 14,
+  "found": 14,
+  "ref": 15,
+  "first": "",
+  "split": "outside",
+  "cas": "108941",
+  "kind": "MS",
+  "name": "环己酮",
+  "detected": "MS",
+  "known": false,
+  "files": [
+   "108941Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108941&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 12,
+   "found": 12,
+   "ref": 15,
+   "first": ""
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "matched": 2,
+  "found": 3,
+  "ref": 2,
+  "first": "",
+  "split": "outside",
+  "cas": "110827",
+  "kind": "IR",
+  "name": "环己烷",
+  "detected": "IR",
+  "known": false,
+  "files": [
+   "110827IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C110827&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 2,
+   "found": 3,
+   "ref": 2,
+   "first": ""
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "matched": 11,
+  "found": 11,
+  "ref": 11,
+  "first": "",
+  "split": "outside",
+  "cas": "110827",
+  "kind": "MS",
+  "name": "环己烷",
+  "detected": "MS",
+  "known": false,
+  "files": [
+   "110827Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C110827&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 10,
+   "found": 10,
+   "ref": 11,
+   "first": ""
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 5,
+  "tie": 1,
+  "matched": 5,
+  "found": 5,
+  "ref": 5,
+  "first": "甲醇",
+  "split": "audit",
+  "cas": "71238",
+  "kind": "IR",
+  "name": "正丙醇",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "71238IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71238&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 5,
+   "tie": 1,
+   "matched": 5,
+   "found": 5,
+   "ref": 5,
+   "first": "甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 9,
+  "found": 9,
+  "ref": 9,
+  "first": "正丙醇",
+  "split": "audit",
+  "cas": "71238",
+  "kind": "MS",
+  "name": "正丙醇",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "71238Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71238&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 9,
+   "found": 9,
+   "ref": 9,
+   "first": "正丙醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 4,
+  "tie": 1,
+  "matched": 13,
+  "found": 13,
+  "ref": 14,
+  "first": "苯",
+  "split": "audit",
+  "cas": "100663",
+  "kind": "IR",
+  "name": "苯甲醚",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "100663IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100663&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 4,
+   "tie": 1,
+   "matched": 12,
+   "found": 12,
+   "ref": 14,
+   "first": "苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 13,
+  "found": 13,
+  "ref": 13,
+  "first": "苯甲醚",
+  "split": "audit",
+  "cas": "100663",
+  "kind": "MS",
+  "name": "苯甲醚",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "100663Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100663&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 13,
+   "found": 13,
+   "ref": 13,
+   "first": "苯甲醚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 3,
+  "tie": 1,
+  "matched": 6,
+  "found": 7,
+  "ref": 6,
+  "first": "甲醇",
+  "split": "audit",
+  "cas": "107211",
+  "kind": "IR",
+  "name": "乙二醇",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "107211IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107211&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 3,
+   "tie": 1,
+   "matched": 6,
+   "found": 7,
+   "ref": 6,
+   "first": "甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "matched": 5,
+  "found": 5,
+  "ref": 5,
+  "first": "乙醛",
+  "split": "audit",
+  "cas": "107211",
+  "kind": "MS",
+  "name": "乙二醇",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "107211Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107211&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 5,
+   "found": 5,
+   "ref": 5,
+   "first": "乙醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "matched": 0,
+  "found": 8,
+  "ref": 0,
+  "first": "苯酚",
+  "split": "audit",
+  "cas": "100516",
+  "kind": "IR",
+  "name": "苯甲醇",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "100516IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100516&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "matched": 0,
+   "found": 8,
+   "ref": 0,
+   "first": "苯酚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 16,
+  "found": 16,
+  "ref": 17,
+  "first": "苯甲醇",
+  "split": "audit",
+  "cas": "100516",
+  "kind": "MS",
+  "name": "苯甲醇",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "100516Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100516&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 16,
+   "found": 16,
+   "ref": 17,
+   "first": "苯甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 11,
+  "found": 11,
+  "ref": 11,
+  "first": "苯甲酸甲酯",
+  "split": "audit",
+  "cas": "93583",
+  "kind": "IR",
+  "name": "苯甲酸甲酯",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "93583IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C93583&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 11,
+   "found": 12,
+   "ref": 11,
+   "first": "苯甲酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 6,
+  "found": 6,
+  "ref": 6,
+  "first": "苯甲酸甲酯",
+  "split": "audit",
+  "cas": "93583",
+  "kind": "MS",
+  "name": "苯甲酸甲酯",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "93583Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C93583&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "苯甲酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 14,
+  "found": 14,
+  "ref": 16,
+  "first": "丁酸",
+  "split": "audit",
+  "cas": "123386",
+  "kind": "IR",
+  "name": "丙醛",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "123386IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C123386&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 12,
+   "found": 12,
+   "ref": 16,
+   "first": "丁酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "丙醛",
+  "split": "audit",
+  "cas": "123386",
+  "kind": "MS",
+  "name": "丙醛",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "123386Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C123386&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 7,
+   "found": 7,
+   "ref": 7,
+   "first": "丙醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 6,
+  "found": 7,
+  "ref": 6,
+  "first": "苯甲酸甲酯",
+  "split": "audit",
+  "cas": "60355",
+  "kind": "IR",
+  "name": "乙酰胺",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "60355IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C60355&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 6,
+   "found": 7,
+   "ref": 6,
+   "first": "苯甲酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "乙酰胺",
+  "split": "audit",
+  "cas": "60355",
+  "kind": "MS",
+  "name": "乙酰胺",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "60355Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C60355&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "matched": 7,
+   "found": 7,
+   "ref": 7,
+   "first": "乙酰胺"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "matched": 7,
+  "found": 7,
+  "ref": 7,
+  "first": "丁酸",
+  "split": "audit",
+  "cas": "107926",
+  "kind": "IR",
+  "name": "丁酸",
+  "detected": "IR",
+  "known": true,
+  "files": [
+   "107926IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107926&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "matched": 7,
+   "found": 7,
+   "ref": 7,
+   "first": "丁酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "matched": 10,
+  "found": 10,
+  "ref": 10,
+  "first": "乙酸乙酯",
+  "split": "audit",
+  "cas": "107926",
+  "kind": "MS",
+  "name": "丁酸",
+  "detected": "MS",
+  "known": true,
+  "files": [
+   "107926Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107926&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 10,
+   "found": 10,
+   "ref": 10,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 14,
+  "found": 14,
+  "ref": 14,
+  "first": "丁酸",
+  "split": "audit",
+  "cas": "79050",
+  "kind": "IR",
+  "name": "丙酰胺",
+  "detected": "IR",
+  "known": false,
+  "files": [
+   "79050IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79050&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 13,
+   "found": 14,
+   "ref": 14,
+   "first": "丁酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 7,
+  "found": 7,
+  "ref": 8,
+  "first": "丁醛",
+  "split": "audit",
+  "cas": "79050",
+  "kind": "MS",
+  "name": "丙酰胺",
+  "detected": "MS",
+  "known": false,
+  "files": [
+   "79050Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79050&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 7,
+   "found": 7,
+   "ref": 8,
+   "first": "丁醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 6,
+  "found": 7,
+  "ref": 6,
+  "first": "甲醇",
+  "split": "audit",
+  "cas": "108930",
+  "kind": "IR",
+  "name": "环己醇",
+  "detected": "IR",
+  "known": false,
+  "files": [
+   "108930IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108930&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 6,
+   "found": 6,
+   "ref": 6,
+   "first": "甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "matched": 16,
+  "found": 16,
+  "ref": 16,
+  "first": "2-戊酮",
+  "split": "audit",
+  "cas": "108930",
+  "kind": "MS",
+  "name": "环己醇",
+  "detected": "MS",
+  "known": false,
+  "files": [
+   "108930Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108930&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 16,
+   "found": 16,
+   "ref": 16,
+   "first": "2-戊酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 12,
+  "found": 12,
+  "ref": 16,
+  "first": "苯甲酸",
+  "split": "audit",
+  "cas": "100425",
+  "kind": "IR",
+  "name": "苯乙烯",
+  "detected": "IR",
+  "known": false,
+  "files": [
+   "100425IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100425&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 11,
+   "found": 11,
+   "ref": 16,
+   "first": "苯胺"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "matched": 11,
+  "found": 11,
+  "ref": 12,
+  "first": "苯甲酸",
+  "split": "audit",
+  "cas": "100425",
+  "kind": "MS",
+  "name": "苯乙烯",
+  "detected": "MS",
+  "known": false,
+  "files": [
+   "100425Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100425&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 11,
+   "found": 11,
+   "ref": 12,
+   "first": "苯甲酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "matched": 5,
+  "found": 5,
+  "ref": 5,
+  "first": "乙醚",
+  "split": "audit",
+  "cas": "75047",
+  "kind": "IR",
+  "name": "乙胺",
+  "detected": "IR",
+  "known": false,
+  "files": [
+   "75047IR.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75047&Index=0&Type=IR&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "matched": 5,
+   "found": 5,
+   "ref": 5,
+   "first": "乙醚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "matched": 8,
+  "found": 8,
+  "ref": 8,
+  "first": "乙醛",
+  "split": "audit",
+  "cas": "75047",
+  "kind": "MS",
+  "name": "乙胺",
+  "detected": "MS",
+  "known": false,
+  "files": [
+   "75047Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75047&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "matched": 8,
+   "found": 8,
+   "ref": 8,
+   "first": "乙醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙醇",
+  "split": "dev",
+  "cas": "64175",
+  "kind": "H",
+  "name": "乙醇",
+  "detected": "H",
+  "known": true,
+  "files": [
+   "eth.png"
+  ],
+  "urls": [
+   "https://upload.wikimedia.org/wikipedia/commons/6/64/Ethanol_1H_NMR.png"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙酸乙酯",
+  "split": "dev",
+  "cas": "141786",
+  "kind": "combined",
+  "name": "乙酸乙酯",
+  "detected": "IR+MS+H",
+  "known": true,
+  "files": [
+   "141786IR.png",
+   "141786Mass.png",
+   "141786-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C141786&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C141786&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-ethyl-acetate.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "丁酮",
+  "split": "dev",
+  "cas": "78933",
+  "kind": "combined",
+  "name": "丁酮",
+  "detected": "IR+MS+H+C",
+  "known": true,
+  "files": [
+   "78933IR.png",
+   "78933Mass.png",
+   "78933-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78933&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78933&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-2-butanone.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "丁酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "first": "丁醛",
+  "split": "dev",
+  "cas": "123728",
+  "kind": "combined",
+  "name": "丁醛",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "123728IR.png",
+   "123728Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C123728&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C123728&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "first": "丁醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "正丁醇",
+  "split": "dev",
+  "cas": "71363",
+  "kind": "combined",
+  "name": "正丁醇",
+  "detected": "IR+MS+H",
+  "known": true,
+  "files": [
+   "71363IR.png",
+   "71363Mass.png",
+   "71363-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71363&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71363&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-butanol-1.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "正丁醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "溴乙烷",
+  "split": "dev",
+  "cas": "74964",
+  "kind": "combined",
+  "name": "溴乙烷",
+  "detected": "IR+MS+H",
+  "known": true,
+  "files": [
+   "74964IR.png",
+   "74964Mass.png",
+   "74964-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C74964&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C74964&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-bromoethane.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "溴乙烷"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "丙酸乙酯",
+  "split": "dev",
+  "cas": "105373",
+  "kind": "combined",
+  "name": "丙酸乙酯",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "105373IR.png",
+   "105373Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C105373&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C105373&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "丙酸乙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙醇",
+  "split": "dev",
+  "cas": "64175",
+  "kind": "combined",
+  "name": "乙醇",
+  "detected": "IR+MS+H",
+  "known": true,
+  "files": [
+   "64175IR.png",
+   "64175Mass.png",
+   "eth.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C64175&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C64175&Index=0&Type=Mass&Large=on",
+   "https://upload.wikimedia.org/wikipedia/commons/6/64/Ethanol_1H_NMR.png"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "苯乙酮",
+  "split": "dev",
+  "cas": "98862",
+  "kind": "combined",
+  "name": "苯乙酮",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "98862IR.png",
+   "98862Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C98862&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C98862&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "苯乙酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "甲苯",
+  "split": "dev",
+  "cas": "108883",
+  "kind": "combined",
+  "name": "甲苯",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "108883IR.png",
+   "108883Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108883&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108883&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "甲苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙腈",
+  "split": "dev",
+  "cas": "75058",
+  "kind": "combined",
+  "name": "乙腈",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "75058IR.png",
+   "75058Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75058&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75058&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙腈"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "丙酸甲酯",
+  "split": "holdout",
+  "cas": "554121",
+  "kind": "combined",
+  "name": "丙酸甲酯",
+  "detected": "IR+MS+H",
+  "known": true,
+  "files": [
+   "554121IR.png",
+   "554121Mass.png",
+   "554121-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C554121&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C554121&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-methyl-propionate.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "丙酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "异丁醛",
+  "split": "holdout",
+  "cas": "78842",
+  "kind": "combined",
+  "name": "异丁醛",
+  "detected": "MS+H",
+  "known": true,
+  "files": [
+   "78842Mass.png",
+   "78842-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78842&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-Isobutyraldehyde.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "异丁醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "2-戊酮",
+  "split": "holdout",
+  "cas": "107879",
+  "kind": "combined",
+  "name": "2-戊酮",
+  "detected": "IR+MS+H",
+  "known": true,
+  "files": [
+   "107879IR.png",
+   "107879Mass.png",
+   "107879-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107879&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107879&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-2-pentanone.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "2-戊酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "3-戊酮",
+  "split": "holdout",
+  "cas": "96220",
+  "kind": "combined",
+  "name": "3-戊酮",
+  "detected": "IR+MS+H",
+  "known": true,
+  "files": [
+   "96220IR.png",
+   "96220Mass.png",
+   "96220-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C96220&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C96220&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-pentanone-3.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "3-戊酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "异丁酸",
+  "split": "holdout",
+  "cas": "79312",
+  "kind": "combined",
+  "name": "异丁酸",
+  "detected": "IR+MS+H",
+  "known": true,
+  "files": [
+   "79312IR.png",
+   "79312Mass.png",
+   "79312-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79312&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79312&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-isobutyric-acid.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "异丁酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙酸正丙酯",
+  "split": "holdout",
+  "cas": "109604",
+  "kind": "combined",
+  "name": "乙酸正丙酯",
+  "detected": "IR+MS+H+C",
+  "known": true,
+  "files": [
+   "109604IR.png",
+   "109604Mass.png",
+   "109604-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C109604&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C109604&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-acetate-propyl-r-18r1.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙酸正丙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙酸异丙酯",
+  "split": "holdout",
+  "cas": "108214",
+  "kind": "combined",
+  "name": "乙酸异丙酯",
+  "detected": "IR+MS+H",
+  "known": true,
+  "files": [
+   "108214IR.png",
+   "108214Mass.png",
+   "108214-0.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108214&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108214&Index=0&Type=Mass&Large=on",
+   "https://organicchemistrydata.org/hansreich/resources/nmr/nmr_data/nmr-spectra/NMR-acetate-isopropyl-r-18r3.pdf"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙酸异丙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "丙酮",
+  "split": "holdout",
+  "cas": "67641",
+  "kind": "combined",
+  "name": "丙酮",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "67641IR.png",
+   "67641Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67641&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67641&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "丙酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "苯甲醛",
+  "split": "holdout",
+  "cas": "100527",
+  "kind": "combined",
+  "name": "苯甲醛",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "100527IR.png",
+   "100527Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100527&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100527&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "苯甲醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "苯酚",
+  "split": "holdout",
+  "cas": "108952",
+  "kind": "combined",
+  "name": "苯酚",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "108952IR.png",
+   "108952Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108952&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108952&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "苯酚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙醚",
+  "split": "holdout",
+  "cas": "60297",
+  "kind": "combined",
+  "name": "乙醚",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "60297IR.png",
+   "60297Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C60297&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C60297&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙醚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "first": "苯酚",
+  "split": "holdout",
+  "cas": "62533",
+  "kind": "combined",
+  "name": "苯胺",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "62533IR.png",
+   "62533Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C62533&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C62533&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "first": "苯酚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "异丙醇",
+  "split": "blind",
+  "cas": "67630",
+  "kind": "combined",
+  "name": "异丙醇",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "67630IR.png",
+   "67630Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67630&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67630&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "异丙醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙酸",
+  "split": "blind",
+  "cas": "64197",
+  "kind": "combined",
+  "name": "乙酸",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "64197IR.png",
+   "64197Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C64197&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C64197&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙酸甲酯",
+  "split": "blind",
+  "cas": "79209",
+  "kind": "combined",
+  "name": "乙酸甲酯",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "79209IR.png",
+   "79209Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79209&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79209&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "苯",
+  "split": "blind",
+  "cas": "71432",
+  "kind": "combined",
+  "name": "苯",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "71432IR.png",
+   "71432Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71432&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71432&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙苯",
+  "split": "blind",
+  "cas": "100414",
+  "kind": "combined",
+  "name": "乙苯",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "100414IR.png",
+   "100414Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100414&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100414&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙苯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙醛",
+  "split": "blind",
+  "cas": "75070",
+  "kind": "combined",
+  "name": "乙醛",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "75070IR.png",
+   "75070Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75070&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75070&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 2,
+  "tie": 1,
+  "first": "正丁醇",
+  "split": "blind",
+  "cas": "78831",
+  "kind": "combined",
+  "name": "异丁醇",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "78831IR.png",
+   "78831Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78831&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C78831&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 2,
+   "tie": 1,
+   "first": "正丁醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "甲醇",
+  "split": "blind",
+  "cas": "67561",
+  "kind": "combined",
+  "name": "甲醇",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "67561IR.png",
+   "67561Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67561&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C67561&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "first": "乙酸异丙酯",
+  "split": "outside",
+  "cas": "108941",
+  "kind": "combined",
+  "name": "环己酮",
+  "detected": "IR+MS",
+  "known": false,
+  "files": [
+   "108941IR.png",
+   "108941Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108941&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108941&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "first": "乙酸异丙酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "first": "",
+  "split": "outside",
+  "cas": "110827",
+  "kind": "combined",
+  "name": "环己烷",
+  "detected": "IR+MS",
+  "known": false,
+  "files": [
+   "110827IR.png",
+   "110827Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C110827&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C110827&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "first": ""
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "正丙醇",
+  "split": "audit",
+  "cas": "71238",
+  "kind": "combined",
+  "name": "正丙醇",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "71238IR.png",
+   "71238Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71238&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C71238&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "正丙醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "苯甲醚",
+  "split": "audit",
+  "cas": "100663",
+  "kind": "combined",
+  "name": "苯甲醚",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "100663IR.png",
+   "100663Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100663&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100663&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "苯甲醚"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 5,
+  "tie": 0,
+  "first": "乙醇",
+  "split": "audit",
+  "cas": "107211",
+  "kind": "combined",
+  "name": "乙二醇",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "107211IR.png",
+   "107211Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107211&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107211&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 5,
+   "tie": 0,
+   "first": "乙醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "苯甲醇",
+  "split": "audit",
+  "cas": "100516",
+  "kind": "combined",
+  "name": "苯甲醇",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "100516IR.png",
+   "100516Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100516&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100516&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "苯甲醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "苯甲酸甲酯",
+  "split": "audit",
+  "cas": "93583",
+  "kind": "combined",
+  "name": "苯甲酸甲酯",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "93583IR.png",
+   "93583Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C93583&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C93583&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "苯甲酸甲酯"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "丙醛",
+  "split": "audit",
+  "cas": "123386",
+  "kind": "combined",
+  "name": "丙醛",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "123386IR.png",
+   "123386Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C123386&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C123386&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "丙醛"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 0,
+  "first": "乙酰胺",
+  "split": "audit",
+  "cas": "60355",
+  "kind": "combined",
+  "name": "乙酰胺",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "60355IR.png",
+   "60355Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C60355&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C60355&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 0,
+   "first": "乙酰胺"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 1,
+  "tie": 1,
+  "first": "丁酸",
+  "split": "audit",
+  "cas": "107926",
+  "kind": "combined",
+  "name": "丁酸",
+  "detected": "IR+MS",
+  "known": true,
+  "files": [
+   "107926IR.png",
+   "107926Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107926&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C107926&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 1,
+   "tie": 1,
+   "first": "丁酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "first": "丁酮",
+  "split": "audit",
+  "cas": "79050",
+  "kind": "combined",
+  "name": "丙酰胺",
+  "detected": "IR+MS",
+  "known": false,
+  "files": [
+   "79050IR.png",
+   "79050Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79050&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C79050&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "first": "丁酮"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 1,
+  "first": "乙二醇",
+  "split": "audit",
+  "cas": "108930",
+  "kind": "combined",
+  "name": "环己醇",
+  "detected": "IR+MS",
+  "known": false,
+  "files": [
+   "108930IR.png",
+   "108930Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108930&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C108930&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 1,
+   "first": "乙二醇"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "first": "苯甲酸",
+  "split": "audit",
+  "cas": "100425",
+  "kind": "combined",
+  "name": "苯乙烯",
+  "detected": "IR+MS",
+  "known": false,
+  "files": [
+   "100425IR.png",
+   "100425Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100425&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C100425&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "first": "苯甲酸"
+  }
+ },
+ {
+  "complete": 1,
+  "rank": 0,
+  "tie": 0,
+  "first": "乙醛",
+  "split": "audit",
+  "cas": "75047",
+  "kind": "combined",
+  "name": "乙胺",
+  "detected": "IR+MS",
+  "known": false,
+  "files": [
+   "75047IR.png",
+   "75047Mass.png"
+  ],
+  "urls": [
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75047&Index=0&Type=IR&Large=on",
+   "https://webbook.nist.gov/cgi/cbook.cgi?Spec=C75047&Index=0&Type=Mass&Large=on"
+  ],
+  "jpeg": {
+   "complete": 1,
+   "rank": 0,
+   "tie": 0,
+   "first": "乙醛"
+  }
+ }
+]

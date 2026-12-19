@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SpectraAI · 波谱解析工作台</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="digitize.css" />
+    <script defer src="auto.js"></script>
+    <script defer src="digitize.js"></script>
+    <script defer src="plots.js"></script>
+    <script defer src="bench.js"></script>
+    <script defer src="browser.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="bar">
+      <div class="wrap flex">
+        <a class="brand flex" href="./"
+          ><img src="logo.svg" width="34" alt="" /><span>Spectra<b>AI</b></span></a
+        >
+        <nav class="flex">
+          <button class="navactive" data-do="desk" data-icon="grid">工作台</button>
+          <button data-do="history" data-icon="history">分析记录</button>
+          <button data-do="examples" data-icon="book">示例库</button>
+          <button data-do="bench" data-icon="check">测试集</button>
+        </nav>
+        <div class="grow"></div>
+        <span class="local flex"><i></i>本地运行</span><span class="vline"></span>
+        <button class="quiet" data-do="help" data-icon="help">使用指南</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="heading flex">
+        <div class="flex name">
+          <h1 id="title">未知样品 01</h1>
+          <button data-do="rename" data-icon="edit" class="tiny" title="修改名称"></button
+          ><span class="pill" id="badge">示例数据</span>
+        </div>
+        <div class="actions flex">
+          <button data-do="new" data-icon="plus" class="btn">新建分析</button>
+          <button data-do="export" data-icon="download" class="btn" id="export">导出报告</button>
+          <button data-do="run" data-icon="play" class="btn primary" id="run">开始解析</button>
+        </div>
+      </section>
+      <div id="scanInfo" hidden>
+        <b>自动读图</b><span id="scanText"></span
+        ><button class="link" data-do="original">核对当前谱图</button>
+      </div>
+      <div id="notice" role="alert" hidden></div>
+      <div class="layout">
+        <aside class="stack">
+          <section class="card formcard">
+            <div class="cap">
+              <h2 data-icon="flask">样品信息</h2>
+              <button class="tiny" data-do="clearInfo" title="清空样品信息" data-icon="erase"></button>
+            </div>
+            <div id="info">
+              <label
+                >分子式<input id="formula" maxlength="70" autocomplete="off" placeholder="未知时可留空"
+              /></label>
+              <div class="split">
+                <label
+                  >溶剂<input id="solvent" list="solvents" autocomplete="off" placeholder="可选" /><datalist
+                    id="solvents"
+                  >
+                    <option>CDCl3</option>
+                    <option>DMSO-d6</option>
+                    <option>CD3OD</option>
+                    <option>D2O</option>
+                    <option>C6D6</option>
+                  </datalist></label
+                >
+                <label
+                  >频率 (MHz)<input id="frequency" type="number" min="1" max="2000" placeholder="可选"
+                /></label>
+              </div>
+              <details id="extra">
+                <summary>高分辨质谱 HRMS</summary>
+                <div class="split">
+                  <label>实测值<input id="hrms" placeholder="精确值" inputmode="decimal" /></label>
+                  <label
+                    >离子形式<select id="adduct">
+                      <option value="M">中性 M</option>
+                      <option>[M+H]+</option>
+                      <option>[M-H]-</option>
+                      <option>[M+Na]+</option>
+                    </select></label
+                  >
+                </div>
+              </details>
+            </div>
+            <div id="stats" class="split"></div>
+          </section>
+          <section class="card datas">
+            <div class="cap">
+              <h2 data-icon="layers">波谱数据</h2>
+              <button class="tiny" data-do="add" data-icon="plus" title="添加谱图"></button>
+            </div>
+            <div id="files"></div>
+            <input hidden type="file" id="many" accept="image/png,image/jpeg,image/webp,image/bmp" multiple />
+            <button id="drop" data-do="image">
+              <span data-icon="upload"></span><b>上传谱图截图</b><small>拖放或粘贴 · 自动识别并解析</small>
+            </button>
+            <button class="link" id="multiimage" data-do="multiimage" data-icon="layers">
+              同一样品多图联合解析</button
+            ><button class="btn textentry" data-do="add" data-icon="text">输入波谱数据</button>
+          </section>
+        </aside>
+        <div class="stack middle">
+          <section class="card viewer" id="viewer">
+            <div class="cap">
+              <h2 data-icon="pulse">谱图查看器</h2>
+              <div class="flex tools">
+                <button class="tiny" data-do="zoomout" title="缩小" data-icon="minuszoom"></button>
+                <button class="tiny" data-do="zoomin" title="放大选中峰" data-icon="zoom"></button>
+                <button class="tiny" data-do="reset" title="重置视图" data-icon="reset"></button>
+                <span class="vline"></span
+                ><button class="tiny" data-do="expand" title="切换大图" data-icon="expand"></button>
+              </div>
+            </div>
+            <div id="tabs" class="flex"></div>
+            <div id="graph"></div>
+            <div class="plotfoot flex" id="plotfoot"></div>
+          </section>
+          <section class="card tablecard">
+            <div class="cap">
+              <h2 data-icon="table">峰归属表 <span id="count"></span></h2>
+              <button class="link" data-icon="edit" data-do="edit">编辑数据</button>
+            </div>
+            <div id="table"></div>
+            <div id="peaknote" hidden></div>
+          </section>
+        </div>
+        <aside class="stack results">
+          <section class="card">
+            <div class="cap">
+              <h2 data-icon="molecule">候选结构</h2>
+              <div id="pages" class="flex"></div>
+            </div>
+            <div id="compound"></div>
+          </section>
+          <section class="card reasons">
+            <div class="flex whytabs">
+              <button data-icon="list" data-do="steps">解析过程</button
+              ><button data-icon="check" data-do="verify">结构验证</button>
+            </div>
+            <div id="steps"></div>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <footer class="contact">如有问题请联系微信：<strong>k2627406168</strong></footer>
+    <div id="toast" role="status"></div>
+    <dialog id="modal">
+      <div class="cap">
+        <h2 id="modalTitle"></h2>
+        <button class="tiny" data-do="close" data-icon="close" title="关闭"></button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+    <section id="print"></section>
+  </body>
+</html>
