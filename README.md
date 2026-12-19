@@ -2,6 +2,8 @@
 
 面向普通有机小分子的本地教学工具。所有峰表均在本机计算。无需账号、API 密钥或云服务。
 
+[打开在线工作台](https://jikuanzhuang-alt.github.io/SpectraAI/) · [浏览真实谱图测试结果](https://jikuanzhuang-alt.github.io/SpectraAI/#tests)
+
 ## 浏览器版
 
 在项目目录运行 `python3 build_pages.py`，构建脚本从 npm 下载固定版本 Pyodide，校验后生成 `dist/`。将该目录部署到静态网站根目录即可。可用 `python3 -m http.server 8080 --bind 127.0.0.1 --directory dist` 预览。
