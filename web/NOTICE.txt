@@ -1,0 +1,5 @@
+SpectraAI project code is MIT licensed. See LICENSE.
+The web distribution includes unmodified Pyodide 0.27.7 binaries from npm.
+Pyodide source and license: https://github.com/pyodide/pyodide/tree/0.27.7
+See PYODIDE-LICENSE.txt (MPL-2.0) and PYTHON-LICENSE.txt for Python.
+The public spectra linked from the benchmark retain their original rights.
